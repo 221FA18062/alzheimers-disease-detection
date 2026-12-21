@@ -1,0 +1,20 @@
+# Machine Learning model files
+*.h5
+*.keras
+*.pt
+*.pth
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+env/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+*.h5

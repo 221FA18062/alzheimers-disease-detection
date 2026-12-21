@@ -1,0 +1,11 @@
+{
+  "class_indices": {
+    "Detected": 0,
+    "NotDetected": 1
+  },
+  "label_map": {
+    "0": "Detected",
+    "1": "NotDetected"
+  },
+  "description": "Binary classifier: 0=Detected, 1=NotDetected (or reversed \u2014 check class_indices)"
+}

@@ -1,0 +1,194 @@
+{
+  "abi": [
+    {
+      "anonymous": false,
+      "inputs": [
+        {
+          "indexed": true,
+          "internalType": "uint256",
+          "name": "onChainId",
+          "type": "uint256"
+        },
+        {
+          "indexed": true,
+          "internalType": "uint256",
+          "name": "predictionId",
+          "type": "uint256"
+        },
+        {
+          "indexed": false,
+          "internalType": "bytes32",
+          "name": "dataHash",
+          "type": "bytes32"
+        },
+        {
+          "indexed": false,
+          "internalType": "address",
+          "name": "submittedBy",
+          "type": "address"
+        },
+        {
+          "indexed": false,
+          "internalType": "uint256",
+          "name": "timestamp",
+          "type": "uint256"
+        }
+      ],
+      "name": "PredictionStored",
+      "type": "event"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "uint256",
+          "name": "_onChainId",
+          "type": "uint256"
+        }
+      ],
+      "name": "getRecord",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "predictionId",
+          "type": "uint256"
+        },
+        {
+          "internalType": "bytes32",
+          "name": "dataHash",
+          "type": "bytes32"
+        },
+        {
+          "internalType": "address",
+          "name": "submittedBy",
+          "type": "address"
+        },
+        {
+          "internalType": "uint256",
+          "name": "timestamp",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "uint256",
+          "name": "_predictionId",
+          "type": "uint256"
+        }
+      ],
+      "name": "getRecordByPredictionId",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "predictionId",
+          "type": "uint256"
+        },
+        {
+          "internalType": "bytes32",
+          "name": "dataHash",
+          "type": "bytes32"
+        },
+        {
+          "internalType": "address",
+          "name": "submittedBy",
+          "type": "address"
+        },
+        {
+          "internalType": "uint256",
+          "name": "timestamp",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "name": "predictionIndex",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "name": "records",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "predictionId",
+          "type": "uint256"
+        },
+        {
+          "internalType": "bytes32",
+          "name": "dataHash",
+          "type": "bytes32"
+        },
+        {
+          "internalType": "address",
+          "name": "submittedBy",
+          "type": "address"
+        },
+        {
+          "internalType": "uint256",
+          "name": "timestamp",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "uint256",
+          "name": "_predictionId",
+          "type": "uint256"
+        },
+        {
+          "internalType": "bytes32",
+          "name": "_dataHash",
+          "type": "bytes32"
+        }
+      ],
+      "name": "storePrediction",
+      "outputs": [],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "totalRecords",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    }
+  ],
+  "bytecode": "608060405234801561001057600080fd5b50610807806100206000396000f3fe608060405234801561001057600080fd5b50600436106100625760003560e01c806303e9e60914610067578063125f89741461009a57806323a2244d146100b85780632e43b9a8146100eb578063344610671461010757806340721f941461013a575b600080fd5b610081600480360381019061007c9190610520565b61016a565b60405161009194939291906105b6565b60405180910390f35b6100a2610220565b6040516100af91906105fb565b60405180910390f35b6100d260048036038101906100cd9190610520565b61022c565b6040516100e294939291906105b6565b60405180910390f35b61010560048036038101906101009190610642565b610341565b005b610121600480360381019061011c9190610520565b61046d565b60405161013194939291906105b6565b60405180910390f35b610154600480360381019061014f9190610520565b6104cd565b60405161016191906105fb565b60405180910390f35b60008060008060008054905085106101b7576040517f08c379a00000000000000000000000000000000000000000000000000000000081526004016101ae906106df565b60405180910390fd5b60008086815481106101cc576101cb6106ff565b5b90600052602060002090600402019050806000015481600101548260020160009054906101000a900473ffffffffffffffffffffffffffffffffffffffff1683600301549450945094509450509193509193565b60008080549050905090565b6000806000806000600160008781526020019081526020016000205490506000805490508110610291576040517f08c379a0000000000000000000000000000000000000000000000000000000008152600401610288906106df565b60405180910390fd5b60008082815481106102a6576102a56106ff565b5b90600052602060002090600402019050868160000154146102fc576040517f08c379a00000000000000000000000000000000000000000000000000000000081526004016102f39061077a565b60405180910390fd5b806000015481600101548260020160009054906101000a900473ffffffffffffffffffffffffffffffffffffffff168360030154955095509550955050509193509193565b600080805490509050600060405180608001604052808581526020018481526020013373ffffffffffffffffffffffffffffffffffffffff168152602001428152509080600181540180825580915050600190039060005260206000209060040201600090919091909150600082015181600001556020820151816001015560408201518160020160006101000a81548173ffffffffffffffffffffffffffffffffffffffff021916908373ffffffffffffffffffffffffffffffffffffffff16021790555060608201518160030155505080600160008581526020019081526020016000208190555082817ff8b4992729836a6589bee3ce8e92945d9a534f35f6008d5950efed1cb67d8c4b8433426040516104609392919061079a565b60405180910390a3505050565b6000818154811061047d57600080fd5b90600052602060002090600402016000915090508060000154908060010154908060020160009054906101000a900473ffffffffffffffffffffffffffffffffffffffff16908060030154905084565b60016020528060005260406000206000915090505481565b600080fd5b6000819050919050565b6104fd816104ea565b811461050857600080fd5b50565b60008135905061051a816104f4565b92915050565b600060208284031215610536576105356104e5565b5b60006105448482850161050b565b91505092915050565b610556816104ea565b82525050565b6000819050919050565b61056f8161055c565b82525050565b600073ffffffffffffffffffffffffffffffffffffffff82169050919050565b60006105a082610575565b9050919050565b6105b081610595565b82525050565b60006080820190506105cb600083018761054d565b6105d86020830186610566565b6105e560408301856105a7565b6105f2606083018461054d565b95945050505050565b6000602082019050610610600083018461054d565b92915050565b61061f8161055c565b811461062a57600080fd5b50565b60008135905061063c81610616565b92915050565b60008060408385031215610659576106586104e5565b5b60006106678582860161050b565b92505060206106788582860161062d565b9150509250929050565b600082825260208201905092915050565b7f5265636f726420646f6573206e6f742065786973740000000000000000000000600082015250565b60006106c9601583610682565b91506106d482610693565b602082019050919050565b600060208201905081810360008301526106f8816106bc565b9050919050565b7f4e487b7100000000000000000000000000000000000000000000000000000000600052603260045260246000fd5b7f5265636f7264206d69736d617463680000000000000000000000000000000000600082015250565b6000610764600f83610682565b915061076f8261072e565b602082019050919050565b6000602082019050818103600083015261079381610757565b9050919050565b60006060820190506107af6000830186610566565b6107bc60208301856105a7565b6107c9604083018461054d565b94935050505056fea264697066735822122098526101c7132abf6b4f82c9b8540930c2d26d4ccbb3ed4b1ed29d04aa48b03164736f6c63430008130033"
+}
